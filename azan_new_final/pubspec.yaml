@@ -1,0 +1,29 @@
+name: azan_new_final
+description: "A new Flutter project for prayer times using scientific formulas."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # المكتبات المطلوبة لتشغيل المعادلات والموقع والصوت
+  geolocator: ^10.1.0
+  audioplayers: ^5.2.1
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # تعريف مجلد الصوت ليعمل زر المعاينة
+  assets:
+    - assets/sounds/

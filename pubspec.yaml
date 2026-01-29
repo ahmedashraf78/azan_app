@@ -1,0 +1,27 @@
+name: moazzen_app
+description: A prayer times app using astronomical equations from PDF.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  geolocator: ^10.1.0
+  intl: ^0.18.1
+  # أضفنا مكتبة الصوت هنا لتشغيل الأذان
+  audioplayers: ^5.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # يجب إضافة هذا الجزء ليتعرف التطبيق على الصور والأصوات
+  assets:
+    - assets/images/background.jpg
+    - assets/sounds/azan.mp3
